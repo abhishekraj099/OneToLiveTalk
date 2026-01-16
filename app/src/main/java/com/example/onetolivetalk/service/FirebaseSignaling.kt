@@ -1,7 +1,6 @@
 package com.example.onetolivetalk.service
 
 import com.example.onetolivetalk.data.model.Room
-import com.example.onetolivetalk.data.model.SignalType
 import com.example.onetolivetalk.data.model.SignalingMessage
 import com.google.firebase.database.*
 import kotlinx.coroutines.channels.awaitClose
@@ -44,7 +43,7 @@ class FirebaseSignaling {
             } else {
                 false
             }
-        } catch (e: Exception) {
+        } catch (_: Exception) {
             false
         }
     }
